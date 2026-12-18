@@ -1,94 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="940" height="690" viewBox="0 0 940 690" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="13.5">
-<title>Hitesh Ghanchi — terminal</title>
-<defs>
-<linearGradient id="cone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd76a" stop-opacity=".55"/><stop offset="1" stop-color="#ffd76a" stop-opacity=".04"/></linearGradient>
-<radialGradient id="halo"><stop offset="0" stop-color="#ffe9a0" stop-opacity=".9"/><stop offset="1" stop-color="#ffd76a" stop-opacity="0"/></radialGradient>
-<radialGradient id="pool"><stop offset="0" stop-color="#ffd76a" stop-opacity=".5"/><stop offset="1" stop-color="#ffd76a" stop-opacity="0"/></radialGradient>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="640" viewBox="0 0 1100 640" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="13.5" xmlns:c2pa="http://c2pa.org/manifest"><title>Hitesh Ghanchi — terminal</title>
 <style>
 text{white-space:pre}
-.cover{fill:#0d1117;transform-box:fill-box;transform-origin:100% 50%;animation-timing-function:steps(var(--n),end);animation-fill-mode:forwards;animation-name:type}
+.cover{fill:#0d1117;transform-box:fill-box;transform-origin:100% 50%;animation:type var(--d) steps(var(--n),end) var(--t) forwards}
 @keyframes type{from{transform:scaleX(1)}to{transform:scaleX(0)}}
-.dim{animation:dim 14s infinite}
-@keyframes dim{0%,56%{opacity:1}58%,80%{opacity:.28}82%,100%{opacity:1}}
-.glow{animation:glow 14s infinite}
-@keyframes glow{0%{opacity:0}4%{opacity:1}56%{opacity:1}58%,80%{opacity:0}81%{opacity:.7}82%{opacity:.1}83%,100%{opacity:1}}
-.knob{animation:knob 14s infinite}
-@keyframes knob{0%,56%{transform:translateX(18px)}58%,80%{transform:translateX(0)}82%,100%{transform:translateX(18px)}}
-.pill{animation:pill 14s infinite}
-@keyframes pill{0%,56%{fill:#1f6f3a}58%,80%{fill:#30363d}82%,100%{fill:#1f6f3a}}
-.on{animation:on 14s infinite}
-@keyframes on{0%,56%{opacity:1}57%,81%{opacity:0}82%,100%{opacity:1}}
-.off{animation:off 14s infinite}
-@keyframes off{0%,56%{opacity:0}57%,81%{opacity:1}82%,100%{opacity:0}}
-.steam{animation:steam 2.4s ease-in infinite}.s2{animation-delay:1.2s}
-@keyframes steam{0%{opacity:0;transform:translateY(4px)}40%{opacity:.9}100%{opacity:0;transform:translateY(-12px)}}
-.blink{animation:blink 1.1s steps(1) infinite}
-@keyframes blink{50%{opacity:0}}
-.bulb{animation:bulb 14s infinite}
-@keyframes bulb{0%,56%{fill:#ffe9a0}58%,80%{fill:#484f58}82%,100%{fill:#ffe9a0}}
-.flt{animation:flt 3s ease-in-out infinite}
-@keyframes flt{50%{opacity:.8}}
-</style></defs>
-<rect x="1" y="1" width="938" height="688" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
-<path d="M1 13a12 12 0 0 1 12-12h914a12 12 0 0 1 12 12v24H1z" fill="#161b22"/>
+.fcover{fill:#0d1117;transform-box:fill-box;transform-origin:50% 100%;animation:fr 3.6s steps(28,end) 1s forwards}
+@keyframes fr{from{transform:scaleY(1)}to{transform:scaleY(0)}}
+.blink{animation:blink 1.1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+.scan{animation:scan 3.6s steps(28,end) 1s forwards;opacity:0}
+@keyframes scan{0%{opacity:.9;transform:translateY(0)}99%{opacity:.9}100%{opacity:0;transform:translateY(437px)}}
+</style>
+<rect x="1" y="1" width="1098" height="638" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+<path d="M1 13a12 12 0 0 1 12-12h1074a12 12 0 0 1 12 12v24H1z" fill="#161b22"/>
 <circle cx="26" cy="20" r="6" fill="#ff5f56"/>
 <circle cx="48" cy="20" r="6" fill="#ffbd2e"/>
 <circle cx="70" cy="20" r="6" fill="#27c93f"/>
-<text x="470.0" y="25" text-anchor="middle" fill="#6e7681" font-size="12.5">hitesh@github: ~/study</text>
-<line x1="1" y1="38" x2="939" y2="38" stroke="#30363d"/>
-<g class="glow">
-<polygon points="684.2,168 768.2,168 838.2,306 614.2,306" fill="url(#cone)"/>
-<ellipse cx="726.2" cy="308" rx="130" ry="14" fill="url(#pool)"/>
-<circle cx="726.2" cy="146" r="48" fill="url(#halo)" opacity=".5"/>
-<text x="726.2" y="182" text-anchor="middle" fill="#ffd76a" fill-opacity="0.55" font-size="11" xml:space="preserve">· · ·</text>
-<text x="726.2" y="202" text-anchor="middle" fill="#ffd76a" fill-opacity="0.50" font-size="11" xml:space="preserve">· · · ·</text>
-<text x="726.2" y="222" text-anchor="middle" fill="#ffd76a" fill-opacity="0.45" font-size="11" xml:space="preserve">· · · · ·</text>
-<text x="726.2" y="242" text-anchor="middle" fill="#ffd76a" fill-opacity="0.40" font-size="11" xml:space="preserve">· · · · · ·</text>
-<text x="726.2" y="262" text-anchor="middle" fill="#ffd76a" fill-opacity="0.35" font-size="11" xml:space="preserve">· · · · · · · ·</text>
-<text x="726.2" y="282" text-anchor="middle" fill="#ffd76a" fill-opacity="0.30" font-size="11" xml:space="preserve">· · · · · · · · ·</text>
-<text x="726.2" y="302" text-anchor="middle" fill="#ffd76a" fill-opacity="0.25" font-size="11" xml:space="preserve">· · · · · · · · · ·</text>
+<text x="550.0" y="25" text-anchor="middle" fill="#6e7681" font-size="12.5">hitesh@github: ~</text><line x1="1" y1="38" x2="1099" y2="38" stroke="#30363d"/>
+<g fill="#ffa657" font-size="12.96">
+<text x="629.2" y="96.0" textLength="436.8" lengthAdjust="spacing" xml:space="preserve">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⠖⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</text>
+<text x="629.2" y="111.6" textLength="436.8" lengthAdjust="spacing" xml:space="preserve">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡤⢤⡀⠀⠀⠀⠀⢸⠀⢱⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</text>
+<text x="629.2" y="127.2" textLength="436.8" lengthAdjust="spacing" xml:space="preserve">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠳⡀⠈⠢⡀⠀⠀⢀⠀⠈⡄⠀⠀⠀⠀⠀⠀⠀⠀⡔⠦⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</text>
+<text x="629.2" y="142.8" textLength="436.8" lengthAdjust="spacing" xml:space="preserve">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⡤⠊⡹⠀⠀⠘⢄⠀⠈⠲⢖⠈⠀⠀⠱⡀⠀⠀⠀⠀⠀⠀⠀⠙⣄⠈⠢⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</text>
+<text x="629.2" y="158.4" textLength="436.8" lengthAdjust="spacing" xml:space="preserve">⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⡠⠖⠁⢠⠞⠀⠀⠀⠀⠘⡄⠀⠀⠀⠀⠀⠀⠀⢱⠀⠀⠀⠀⠀⠀⠀⠀⠈⡆⠀⠀⠉⠑⠢⢄⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</text>
+<text x="629.2" y="174.0" textLength="436.8" lengthAdjust="spacing" xml:space="preserve">⠀⠀⠀⠀⠀⠀⠀⡠⠚⠁⠀⠀⠀⡇⠀⠀⠀⠀⠀⢀⠇⠀⡤⡀⠀⠀⠀⢀⣼⠀⠀⠀⠀⠀⠀⠀⠀⠀⡇⢠⣾⣿⣷⣶⣤⣄⣉⠑⣄⠀⠀⠀⠀⠀⠀⠀</text>
+<text x="629.2" y="189.6" textLength="436.8" lengthAdjust="spacing" xml:space="preserve">⠀⠀⠀⠀⠀⢀⠞⢁⣴⣾⣿⣿⡆⢇⠀⠀⠀⠀⠀⠸⡀⠀⠂⠿⢦⡰⠀⠀⠋⡄⠀⠀⠀⠀⠀⠀⠀⢰⠁⣿⣿⣿⣿⣿⣿⣿⣿⣷⣌⢆⠀⠀⠀⠀⠀⠀</text>
+<text x="629.2" y="205.2" textLength="436.8" lengthAdjust="spacing" xml:space="preserve">⠀⠀⠀⠀⡴⢁⣴⣿⣿⣿⣿⣿⣿⡘⡄⠀⠀⠀⠀⠀⠱⣔⠤⡀⠀⠀⠀⠀⠀⠈⡆⠀⠀⠀⠀⠀⠀⡜⢸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣮⢣⠀⠀⠀⠀⠀</text>
+<text x="629.2" y="220.8" textLength="436.8" lengthAdjust="spacing" xml:space="preserve">⠀⠀⠀⡼⢠⣾⣿⣿⣿⣿⣿⣿⣿⣧⡘⢆⠀⠀⠀⠀⠀⢃⠑⢌⣦⠀⠩⠉⠀⡜⠀⠀⠀⠀⠀⠀⢠⠃⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣧⣣⡀⠀⠀⠀</text>
+<text x="629.2" y="236.4" textLength="436.8" lengthAdjust="spacing" xml:space="preserve">⠀⠀⢰⢃⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣦⠱⡀⠀⠀⠀⢸⠀⠀⠓⠭⡭⠙⠋⠀⠀⠀⠀⠀⠀⠀⡜⢰⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⡱⡄⠀⠀</text>
+<text x="629.2" y="252.0" textLength="436.8" lengthAdjust="spacing" xml:space="preserve">⠀⠀⡏⣼⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣇⢃⠀⠀⠀⢸⠀⠀⠀⠀⢰⠀⠀⠀⠀⠀⠀⠀⢀⠜⢁⣼⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣷⠘⣆⠀</text>
+<text x="629.2" y="267.6" textLength="436.8" lengthAdjust="spacing" xml:space="preserve">⠀⢸⢱⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡘⣆⠀⠀⡆⠀⠀⠀⠀⠘⡄⠀⠀⠀⠀⡠⠖⣡⣾⠁⣸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣧⢸⠀</text>
+<text x="629.2" y="283.2" textLength="436.8" lengthAdjust="spacing" xml:space="preserve">⠀⡏⣾⣿⣿⣿⣿⡿⡛⢟⢿⣿⣿⣿⣿⣿⣿⣧⡈⢦⣠⠃⠀⠀⠀⠀⠀⢱⣀⠤⠒⢉⣾⡉⠻⠋⠈⢘⢿⣿⣿⣿⣿⠿⣿⣿⠏⠉⠻⢿⣿⣿⣿⣿⡘⡆</text>
+<text x="629.2" y="298.8" textLength="436.8" lengthAdjust="spacing" xml:space="preserve">⢰⡇⣿⣿⠟⠁⢸⣠⠂⡄⣃⠜⣿⣿⠿⠿⣿⣿⡿⠦⡎⠀⠀⠀⠀⠀⠒⠉⠉⠑⣴⣿⣿⣎⠁⠠⠂⠮⢔⣿⡿⠉⠁⠀⠹⡛⢀⣀⡠⠀⠙⢿⣿⣿⡇⡇</text>
+<text x="629.2" y="314.4" textLength="436.8" lengthAdjust="spacing" xml:space="preserve">⠘⡇⠏⠀⠀⠀⡾⠤⡀⠑⠒⠈⠣⣀⣀⡀⠤⠋⢀⡜⣀⣠⣤⣀⠀⠀⠀⠀⠀⠀⠙⢿⡟⠉⡃⠈⢀⠴⣿⣿⣀⡀⠀⠀⠀⠈⡈⠊⠀⠀⠀⠀⠙⢿⡇⡇</text>
+<text x="629.2" y="330.0" textLength="436.8" lengthAdjust="spacing" xml:space="preserve">⠀⠿⠀⠀⠀⠀⠈⠀⠉⠙⠓⢤⣀⠀⠁⣀⡠⢔⡿⠊⠀⠀⠀⠀⠙⢦⡀⠀⠐⠢⢄⡀⠁⡲⠃⠀⡜⠀⠹⠟⠻⣿⣰⡐⣄⠎⠀⠀⠀⠀⠀⠀⠀⠀⢣⡇</text>
+<text x="629.2" y="345.6" textLength="436.8" lengthAdjust="spacing" xml:space="preserve">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠉⠉⠁⠀⡜⠀⠀⠀⠀⠀⠀⠀⠀⠱⡀⠀⠀⠀⠙⢦⣀⢀⡴⠁⠀⠀⠀⠀⠉⠁⢱⠈⢆⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</text>
+<text x="629.2" y="361.2" textLength="436.8" lengthAdjust="spacing" xml:space="preserve">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢰⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⢱⠀⠀⠀⠀⠈⢏⠉⠀⠀⠀⠀⠀⠀⠀⠀⠀⡇⠈⡆⠀⠀⠀⠀⠀⠀⠀⠀⠀</text>
+<text x="629.2" y="376.8" textLength="436.8" lengthAdjust="spacing" xml:space="preserve">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡠⣿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡇⠀⠀⠀⠀⠀⠱⡄⠀⠀⠀⠀⠀⠀⠀⠀⡇⠀⢸⠀⠀⠀⠀⠀⠀⠀⠀⠀</text>
+<text x="629.2" y="392.4" textLength="436.8" lengthAdjust="spacing" xml:space="preserve">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⡜⠀⢹⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⠀⠀⠀⠀⠀⠀⠘⣆⠀⠀⠀⠀⠀⠀⣰⠃⠀⠀⡇⠀⠀⠀⠀⠀⠀⠀⠀</text>
+<text x="629.2" y="408.0" textLength="436.8" lengthAdjust="spacing" xml:space="preserve">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡾⠀⠀⠘⣆⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠸⠁⠀⠀⠀⠀⠀⠀⠸⡄⠀⠀⠀⢀⡴⠁⠀⠀⢀⠇⠀⠀⠀⠀⠀⠀⠀⠀</text>
+<text x="629.2" y="423.6" textLength="436.8" lengthAdjust="spacing" xml:space="preserve">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢧⠀⠀⠀⠘⢆⠀⠀⠀⠀⠀⠀⠀⠀⠀⡇⠀⠀⠀⠀⠀⠀⠀⠀⣧⣠⠤⠖⠋⠀⠀⠀⠀⡸⠀⠀⠀⠀⠀⠀⠀⠀⠀</text>
+<text x="629.2" y="439.2" textLength="436.8" lengthAdjust="spacing" xml:space="preserve">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠢⡀⠀⠀⠀⠳⢄⠀⠀⠀⠀⠀⠀⠀⢣⠀⠀⠀⠀⠀⠀⠀⠀⡏⠀⠀⠀⠀⠀⠀⢀⡴⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀</text>
+<text x="629.2" y="454.8" textLength="436.8" lengthAdjust="spacing" xml:space="preserve">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⡠⠊⠈⠁⠀⠀⠀⡔⠛⠲⣤⣀⣀⣀⠀⠈⢣⡀⠀⠀⠀⠀⠀⢸⠁⠀⠀⠀⢀⡠⢔⠝⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</text>
+<text x="629.2" y="470.4" textLength="436.8" lengthAdjust="spacing" xml:space="preserve">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠐⢈⠤⠒⣀⠀⠀⠀⠀⣀⠟⠀⠀⠀⠑⠢⢄⡀⠀⠀⠈⡗⠂⠀⠀⠀⠙⢦⠤⠒⢊⡡⠚⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</text>
+<text x="629.2" y="486.0" textLength="436.8" lengthAdjust="spacing" xml:space="preserve">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠆⠒⣒⡁⠬⠦⠒⠉⠀⠀⠀⠀⠀⠀⠀⠀⠈⠉⠒⢺⢠⠤⡀⢀⠤⡀⠠⠷⡊⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</text>
+<text x="629.2" y="501.6" textLength="436.8" lengthAdjust="spacing" xml:space="preserve">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠘⠣⡀⡱⠧⡀⢰⠓⠤⡁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</text>
+<text x="629.2" y="517.2" textLength="436.8" lengthAdjust="spacing" xml:space="preserve">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠁⠀⠈⠃⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀</text>
 </g>
-<g fill="#6e7681">
-<text x="584" y="84" textLength="331.8" lengthAdjust="spacing" xml:space="preserve">            _.-""""""-._                  </text>
-<text x="584" y="100" textLength="331.8" lengthAdjust="spacing" xml:space="preserve">          .'    .--.    '.                </text>
-<text x="584" y="116" textLength="331.8" lengthAdjust="spacing" xml:space="preserve">         /    .'    '.    \               </text>
-<text x="584" y="132" textLength="331.8" lengthAdjust="spacing" xml:space="preserve">        /____/________\____\=====(o)      </text>
-<text x="584" y="148" textLength="316.0" lengthAdjust="spacing" xml:space="preserve">             \  (  )  /         ||      </text>
-<text x="584" y="164" textLength="331.8" lengthAdjust="spacing" xml:space="preserve">              '-.____.-'          ||      </text>
-<text x="584" y="180" textLength="323.9" lengthAdjust="spacing" xml:space="preserve">              /        \         ||      </text>
-<text x="584" y="196" textLength="323.9" lengthAdjust="spacing" xml:space="preserve">             /          \        ||      </text>
-<text x="584" y="212" textLength="323.9" lengthAdjust="spacing" xml:space="preserve">            /            \       ||      </text>
-<text x="584" y="228" textLength="323.9" lengthAdjust="spacing" xml:space="preserve">           /              \      ||      </text>
-<text x="584" y="244" textLength="323.9" lengthAdjust="spacing" xml:space="preserve">          /                \    (o)      </text>
-<text x="584" y="260" textLength="323.9" lengthAdjust="spacing" xml:space="preserve">         /                  \    ||      </text>
-<text x="584" y="276" textLength="331.8" lengthAdjust="spacing" xml:space="preserve">                                  ||      </text>
-<text x="584" y="292" textLength="331.8" lengthAdjust="spacing" xml:space="preserve">                                  ||      </text>
-<text x="584" y="308" textLength="331.8" lengthAdjust="spacing" xml:space="preserve">   _______________________________||___   </text>
-<text x="584" y="324" textLength="331.8" lengthAdjust="spacing" xml:space="preserve">  |================================||==|  </text>
-<text x="584" y="340" textLength="331.8" lengthAdjust="spacing" xml:space="preserve">  |__________________________________[_|  </text>
-</g>
-<circle class="bulb" cx="726.2" cy="144" r="6" fill="#ffe9a0"/>
-<g class="dim" fill="none" stroke="#79c0ff" stroke-width="1.2">
-<path d="M664.2 294 q31 -9 62 0 q31 -9 62 0 v12 q-31 -8 -62 0 q-31 -8 -62 0z"/><line x1="726.2" y1="292" x2="726.2" y2="306"/>
-<line x1="673.2" y1="296" x2="718.2" y2="296" stroke-width=".7"/><line x1="734.2" y1="296" x2="779.2" y2="296" stroke-width=".7"/>
-<line x1="673.2" y1="299" x2="718.2" y2="299" stroke-width=".7"/><line x1="734.2" y1="299" x2="779.2" y2="299" stroke-width=".7"/>
-<line x1="673.2" y1="302" x2="718.2" y2="302" stroke-width=".7"/><line x1="734.2" y1="302" x2="779.2" y2="302" stroke-width=".7"/>
-</g>
-<g class="dim"><rect x="607.7" y="286" width="22" height="18" rx="3" fill="none" stroke="#e3b341" stroke-width="1.3"/><path d="M629.7 290 h5 a4 4 0 0 1 0 9 h-5" fill="none" stroke="#e3b341" stroke-width="1.3"/>
-<text class="steam" x="612.7" y="282" fill="#6e7681" font-size="12">~</text><text class="steam s2" x="620.7" y="282" fill="#6e7681" font-size="12">~</text></g>
-<text x="615.2" y="375" fill="#6e7681" font-size="11">SW1</text>
-<rect class="pill" x="647.2" y="362" width="44" height="18" rx="9" fill="#1f6f3a" stroke="#30363d"/>
-<circle class="knob" cx="656.2" cy="371" r="7" fill="#e6edf3"/>
-<text class="on" x="701.2" y="375" fill="#3fb950" font-size="11.5">ON</text><text class="off" x="701.2" y="375" fill="#ff7b72" font-size="11.5">OFF</text>
-<g class="dim" font-size="12.5" xml:space="preserve">
-<rect x="584" y="402" width="270" height="168" rx="6" fill="none" stroke="#30363d"/>
-<text x="596" y="402" fill="#6e7681" font-size="11.5" style="paint-order:stroke" stroke="#0d1117" stroke-width="8"> github stats </text>
-<text x="596" y="426" fill="#6e7681">repos</text><text x="842" y="426" text-anchor="end" fill="#c9d1d9">–</text>
-<text x="596" y="445" fill="#6e7681">stars</text><text x="842" y="445" text-anchor="end" fill="#c9d1d9">–</text>
-<text x="596" y="464" fill="#6e7681">followers</text><text x="842" y="464" text-anchor="end" fill="#c9d1d9">–</text>
-<text x="596" y="483" fill="#6e7681">commits / yr</text><text x="842" y="483" text-anchor="end" fill="#c9d1d9">–</text>
-</g>
-<g class="dim">
+<rect class="fcover" x="625.2" y="80.4" width="444.8" height="440.8"/>
+<rect class="scan" x="625.2" y="80.4" width="444.8" height="2" fill="#ffa657"/>
 <text x="30.0" y="88" fill="#3fb950" textLength="105.3" lengthAdjust="spacing" xml:space="preserve">hitesh@github</text>
 <text x="135.3" y="88" fill="#c9d1d9" textLength="8.1" lengthAdjust="spacing" xml:space="preserve">:</text>
 <text x="143.4" y="88" fill="#79c0ff" textLength="8.1" lengthAdjust="spacing" xml:space="preserve">~</text>
@@ -147,30 +105,24 @@ text{white-space:pre}
 <text x="135.3" y="506" fill="#c9d1d9" textLength="8.1" lengthAdjust="spacing" xml:space="preserve">:</text>
 <text x="143.4" y="506" fill="#79c0ff" textLength="8.1" lengthAdjust="spacing" xml:space="preserve">~</text>
 <text x="151.5" y="506" fill="#c9d1d9" textLength="16.2" lengthAdjust="spacing" xml:space="preserve">$ </text>
-<text x="167.7" y="506" fill="#e3b341" textLength="97.2" lengthAdjust="spacing" xml:space="preserve">lamp --study</text>
-</g>
-<g>
-<rect class="cover" x="28" y="72" width="208.5" height="22" style="--n:25;animation-duration:0.30s;animation-delay:0.40s"/>
-<rect class="cover" x="28" y="116" width="459.6" height="22" style="--n:56;animation-duration:0.67s;animation-delay:0.76s"/>
-<rect class="cover" x="28" y="138" width="411.0" height="22" style="--n:50;animation-duration:0.60s;animation-delay:1.49s"/>
-<rect class="cover" x="28" y="160" width="524.4" height="22" style="--n:64;animation-duration:0.77s;animation-delay:2.15s"/>
-<rect class="cover" x="28" y="182" width="370.5" height="22" style="--n:45;animation-duration:0.54s;animation-delay:2.98s"/>
-<rect class="cover" x="28" y="204" width="524.4" height="22" style="--n:64;animation-duration:0.77s;animation-delay:3.58s"/>
-<rect class="cover" x="28" y="226" width="516.3" height="22" style="--n:63;animation-duration:0.76s;animation-delay:4.41s"/>
-<rect class="cover" x="28" y="248" width="524.4" height="22" style="--n:64;animation-duration:0.77s;animation-delay:5.22s"/>
-<rect class="cover" x="28" y="292" width="378.6" height="22" style="--n:46;animation-duration:0.55s;animation-delay:6.05s"/>
-<rect class="cover" x="28" y="314" width="402.9" height="22" style="--n:49;animation-duration:0.59s;animation-delay:6.66s"/>
-<rect class="cover" x="28" y="336" width="297.6" height="22" style="--n:36;animation-duration:0.43s;animation-delay:7.31s"/>
-<rect class="cover" x="28" y="358" width="411.0" height="22" style="--n:50;animation-duration:0.60s;animation-delay:7.80s"/>
-<rect class="cover" x="28" y="380" width="232.8" height="22" style="--n:28;animation-duration:0.34s;animation-delay:8.46s"/>
-<rect class="cover" x="28" y="424" width="249.0" height="22" style="--n:30;animation-duration:0.36s;animation-delay:8.86s"/>
-<rect class="cover" x="28" y="446" width="386.7" height="22" style="--n:47;animation-duration:0.56s;animation-delay:9.28s"/>
-<rect class="cover" x="28" y="490" width="240.9" height="22" style="--n:29;animation-duration:0.35s;animation-delay:9.90s"/>
-</g>
-<g style="opacity:0;animation:show .01s 10.31s forwards"><style>@keyframes show{to{opacity:1}}</style>
-<g class="on"><text x="30" y="528" fill="#3fb950" xml:space="preserve">  ● study mode: ON  · focus 25:00 · commits flowing</text></g>
-<g class="off"><text x="30" y="528" fill="#ff7b72" xml:space="preserve">  ○ lamp off · deploying while you sleep (zzz)</text></g>
-<text x="30" y="563.2" fill="#6e7681" font-size="12" xml:space="preserve">  # github strips JS, so the lamp flips itself every few seconds ;)</text>
-<g class="dim"><text x="30" y="589.6" fill="#3fb950" xml:space="preserve">hitesh@github</text><text x="135.3" y="589.6" fill="#c9d1d9">:</text><text x="143.39999999999998" y="589.6" fill="#79c0ff">~</text><text x="151.5" y="589.6" fill="#c9d1d9">$ </text><rect class="blink" x="167.7" y="577.6" width="8" height="15" fill="#c9d1d9"/></g>
-</g>
-</svg>
+<text x="167.7" y="506" fill="#e3b341" textLength="48.6" lengthAdjust="spacing" xml:space="preserve">whoami</text>
+<text x="30.0" y="528" fill="#c9d1d9" textLength="526.5" lengthAdjust="spacing" xml:space="preserve">  hitesh ghanchi — software engineer, part-time competitive coder</text>
+<rect class="cover" x="28" y="72" width="208.5" height="22" style="--n:25;--d:0.30s;--t:0.40s"/>
+<rect class="cover" x="28" y="116" width="459.6" height="22" style="--n:56;--d:0.67s;--t:0.76s"/>
+<rect class="cover" x="28" y="138" width="411.0" height="22" style="--n:50;--d:0.60s;--t:1.49s"/>
+<rect class="cover" x="28" y="160" width="524.4" height="22" style="--n:64;--d:0.77s;--t:2.15s"/>
+<rect class="cover" x="28" y="182" width="370.5" height="22" style="--n:45;--d:0.54s;--t:2.98s"/>
+<rect class="cover" x="28" y="204" width="524.4" height="22" style="--n:64;--d:0.77s;--t:3.58s"/>
+<rect class="cover" x="28" y="226" width="516.3" height="22" style="--n:63;--d:0.76s;--t:4.41s"/>
+<rect class="cover" x="28" y="248" width="524.4" height="22" style="--n:64;--d:0.77s;--t:5.22s"/>
+<rect class="cover" x="28" y="292" width="378.6" height="22" style="--n:46;--d:0.55s;--t:6.05s"/>
+<rect class="cover" x="28" y="314" width="402.9" height="22" style="--n:49;--d:0.59s;--t:6.66s"/>
+<rect class="cover" x="28" y="336" width="297.6" height="22" style="--n:36;--d:0.43s;--t:7.31s"/>
+<rect class="cover" x="28" y="358" width="411.0" height="22" style="--n:50;--d:0.60s;--t:7.80s"/>
+<rect class="cover" x="28" y="380" width="232.8" height="22" style="--n:28;--d:0.34s;--t:8.46s"/>
+<rect class="cover" x="28" y="424" width="249.0" height="22" style="--n:30;--d:0.36s;--t:8.86s"/>
+<rect class="cover" x="28" y="446" width="386.7" height="22" style="--n:47;--d:0.56s;--t:9.28s"/>
+<rect class="cover" x="28" y="490" width="192.3" height="22" style="--n:23;--d:0.28s;--t:9.90s"/>
+<rect class="cover" x="28" y="512" width="532.5" height="22" style="--n:65;--d:0.78s;--t:10.24s"/>
+<text x="30" y="572" fill="#3fb950">hitesh@github</text><text x="135.3" y="572" fill="#c9d1d9">:</text><text x="143.39999999999998" y="572" fill="#79c0ff">~</text><text x="151.5" y="572" fill="#c9d1d9">$ </text><rect class="blink" x="167.7" y="560" width="8" height="15" fill="#c9d1d9"/>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo1NTgyZmQ5NC0zMzdmLTQ3ZTMtYmE4Yy0zOGUwZmQ3ZTE2OGQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaHSlp79B1wonI0Vd+VDnUFkAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoyOWQ1MmVkNS1hMTZjLTQzMDQtYjNhNS04YTZkNTA0ZjVmYjFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoSSiGm0QxLgd+1o5iGxdkUwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggFZXsM/8GpeoFocWht1Lj4+zaVPEIWdkKB/eGB6/0n1OkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaM5qT8cKfs9zMBrKCePnDPUAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIK4KYOa31AfNbEMB58gLxDMtOM+exRkzs8mT7pyRiI6pZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GUfDZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjU1ODJmZDk0LTMzN2YtNDdlMy1iYThjLTM4ZTBmZDdlMTY4ZC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjdlYjQ0Y2VhLTQ4NDItNGNjZC04OWQ5LTNkZTg3NmNkZmMwMHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAVlewz/wal6gWhxaG3UuPj7NpU8QhZ2QoH94YHr/SfU6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggczbmqefG+6NmXnFsQWmyuPc8VduiqMunHXp4npyRWgOiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg9jgQH3Lebq6Kb4stcrfNwcHwLFs/9zZL59pnRepRPfN0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQOdKRo58My9IV3sG7sITqg6hgKFHoorggqELNSB6dMi66e7eAK56cYqavTPYmub8/gb/uf9+/HsoyQ/5FAjvrlI=</c2pa:manifest></metadata></svg>
